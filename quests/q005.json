@@ -1,0 +1,366 @@
+{
+  "number": 5,
+  "season": 1,
+  "issued": "2026-12-25",
+  "title": "The Deep Spring of Honeyville",
+  "tagline": "Hot mineral water from 8,000 feet down, cold air on your face, and nowhere to be.",
+  "why": "Crystal Hot Springs has been a business since 1901, when it was called Madsen Hot Springs. A hot spring and a cold spring rise less than 50 feet apart here, and the two are mixed to fill the pools. The springs' own history page says the hot water comes up from 8,000 feet underground, is about 22,000 years old, and carries 46,000 milligrams of minerals per litre, which it claims is the highest ever recorded. Shoshone-Bannock families gathered here every year. Chinese railroad workers built cedar tubs to soak in after work. In World War II, buses of recovering soldiers came for three years. Now it is your turn, in the middle of winter, which is the best time to sit in hot water outdoors. This is your first quest that is simply about slowing down together.",
+  "bestDays": "Saturday, Dec 26 is the pick: dry, increasing clouds, high near 39°F, and the pools are open noon to 11 PM. Snow is likely after 2 AM Sunday, long after you are home. Sunday, Dec 27 is mostly sunny but the pools close at 8 PM and Maddox is closed Sundays and Mondays, so Sunday needs the backup rest stop and a phone call first. Later dates work too: Monday to Thursday noon to 10 PM, Friday and Saturday noon to 11 PM, Sunday noon to 8 PM, with regular hours on New Year's Eve and New Year's Day. Rain and snow are likely from Wednesday, Dec 30.",
+  "nightOk": false,
+  "place": {
+    "name": "Crystal Hot Springs",
+    "short": "Crystal Hot Springs",
+    "address": "8215 N Highway 38, Honeyville, UT 84314",
+    "lat": 41.658627,
+    "lon": -112.088188,
+    "hours": "Monday to Thursday noon to 10 PM, Friday and Saturday noon to 11 PM, Sunday noon to 8 PM. Closed Christmas Day. The page lists regular hours for the Christmas school break, New Year's Eve and New Year's Day, and says all hours may change without notice. The Olympic pool opens at 4 PM on Tuesday, Wednesday, Friday, Saturday and Sunday and is closed Monday and Thursday. Water slides run noon to close on weekends and 4 PM to close on weekdays. Phone (435) 339-0038.",
+    "cost": "$18 each, all ages ($15 each for college students, military and seniors). Slides are $2 extra. A locker is $2, and they hold your car keys or a refundable $20 cash deposit for it; ID and cards are not accepted as the deposit.",
+    "parking": "Free parking at the springs. From I-15 take exit 372, head east on Highway 240 for about 1 mile, turn left on Highway 38 and go north 1.7 miles. The springs are on the west side of the highway, and there are signs from the freeway. Bring your own swimsuits and towels; the site lists no rentals. No outside food of any kind and bags are checked at the door, so leave the snacks in the car. Drinks are allowed in plastic or metal bottles, not glass."
+  },
+  "drive": {
+    "summary": "Riverdale north on I-15 to exit 372, then about 2.7 miles on state highways 240 and 38. Roughly 36 miles and 40 minutes each way (my estimate). Interstate and paved state highway the whole way, no canyon and no mountain pass."
+  },
+  "conditions": {
+    "checked": "Dec 25, 2026",
+    "forecast": "National Weather Service point forecast near Honeyville, updated 11:31 AM on Dec 25. Christmas Day: mostly cloudy, high near 38°F, 50 percent chance of snow, under half an inch. Tonight: low near 22°F, 30 percent chance of snow before 8 PM. Saturday Dec 26: increasing clouds, high near 39°F. Saturday night: cloudy, low near 30°F, snow likely after 2 AM, under one inch. Sunday Dec 27: mostly sunny, high near 39°F, low near 20°F overnight. No alerts were listed for this spot.",
+    "roads": "A little snow may have fallen on Christmas Day and it drops to about 22°F overnight, so watch for slick patches on Highway 38 and in the parking lot, even with a dry Saturday. KSL's traffic page (updated 12:42 PM when I read it) showed no incidents or closures on I-15 between Ogden and Tremonton. It does list lane closures for roadwork on US-89 through Perry, which is the road Maddox is on, so expect to slow down there. UDOT's own pages would only give me old stored copies (Dec 5 and earlier), and its I-15 Honeyville to Tremonton paving project was due to finish in late fall with brief lane closures possible. Check the UDOT Traffic app before you leave.",
+    "sunset": "5:12 PM on both Sat Dec 26 and Sun Dec 27 (Brigham City), with dusk ending at 5:43 PM.",
+    "car": "Fine for a Sentra. Interstate and paved state highways, flat valley floor. Nothing in Saturday's forecast calls for chains or traction devices. If the snow arrives early or the roads look icy, bail; it still pays."
+  },
+  "plan": {
+    "steps": [
+      {
+        "time": "12:45 PM",
+        "text": "Leave Riverdale with a full tank, swimsuits, two towels each if you can spare them, and water bottles (plastic or metal). I-15 north to exit 372."
+      },
+      {
+        "time": "1:30 PM",
+        "text": "Arrive at Crystal Hot Springs. Team photo outside first, then pay, get your wristbands and a locker."
+      },
+      {
+        "time": "1:45–4:45",
+        "text": "Soak together. Co-op challenges, duels and the boss happen here. The Olympic pool opens at 4 PM. Take breaks and drink water between hot tubs."
+      },
+      {
+        "time": "4:45 PM",
+        "text": "Out of the water, dry off properly and change. It will be near freezing outside, so dry your hair as well as you can."
+      },
+      {
+        "time": "5:12 PM",
+        "text": "Sunset. Watch it from the parking lot, then go. Be on I-15 by about 5:25 PM, before dusk ends at 5:43."
+      },
+      {
+        "time": "5:50 PM",
+        "text": "Rest stop: dinner at Maddox Ranch House in Perry, about 20 minutes south (my estimate)."
+      },
+      {
+        "time": "7:15 PM",
+        "text": "Head home on I-15 south."
+      },
+      {
+        "time": "7:45 PM",
+        "text": "Home. Check in with your trusted person, then reveal secrets and seal the entry."
+      }
+    ]
+  },
+  "restStop": {
+    "name": "Maddox Ranch House",
+    "address": "1900 S Highway 89, Perry, UT 84302",
+    "what": "Run by the Maddox family since 1949, now the third generation. Steaks cut and aged in-house, bison, skinless fried chicken, fresh-ground burgers, rolls with raspberry butter, homemade root beer, hand-dipped shakes and coconut cream pie. There is a dining room for steaks and a drive-in side for burgers, and a heritage listing says you can watch bison in the stockyard out back.",
+    "hours": "Tuesday to Saturday 11 AM to 9 PM per its own site (a listing site says 9:30 PM on Friday and Saturday). Closed Sunday and Monday. The site says nothing about the day after Christmas, and Saturday nights can be busy, so phone (435) 723-8545 or use the Reserve a Table link on its site.",
+    "backup": "Burgers & Scoops, 808 S Main St, Brigham City. Burgers and ice cream. A listing shows Monday to Thursday and Saturday 10:30 AM to 9 PM, Friday to 10 PM, and no Sunday hours, so phone (435) 723-8500 first. I did not find a rest stop I could confirm as open on a Sunday.",
+    "map": "Maddox Ranch House, 1900 S Highway 89, Perry, UT"
+  },
+  "skySpot": {
+    "kind": "Golden hour soak",
+    "name": "The soaker pool at Crystal Hot Springs",
+    "address": "8215 N Highway 38, Honeyville, UT",
+    "notes": "The low gold light comes from about 4:30 PM. Spend your last fifteen minutes in the water watching the light change, get out at 4:45 PM, and catch the 5:12 PM sunset from the parking lot once you are dry and dressed. The pools stay open until 11 PM, but this is a small-town spot off the interstate, so this quest leaves at sunset. No stargazing on this one.",
+    "map": "Crystal Hot Springs, 8215 N Highway 38, Honeyville, UT"
+  },
+  "costs": {
+    "gas": "About $7. Roughly 72 miles round trip (my estimate) at the Sentra's 33 mpg combined, with the Ogden average at $3.01 a gallon on Dec 25.",
+    "food": "About $30 to $40 for two at the drive-in side (burgers, a shake, a slice of pie), more in the steak dining room. This is my estimate.",
+    "entry": "$36 for two, plus $2 for a locker. $30 if you both qualify for the college, military or senior rate. Slides are $2 extra each.",
+    "total": "About $75 to $85 for two",
+    "notes": "The food figure is my estimate; Maddox's site shows no prices. The locker also needs your car keys or a refundable $20 in cash as a deposit. The pricing page does not say which payment types the springs take, so bring some cash."
+  },
+  "safety": {
+    "cell": "The drive is on I-15 until the last 2.7 miles, and Honeyville is a small farm town. I found no source on coverage there and did not check your carrier's map, so send your trusted person a message from the parking lot before you go in. The front office is staffed while the pools are open: (435) 339-0038.",
+    "gas": "Fill up before leaving Riverdale; the round trip uses a little over two gallons. Nearest listed station: Sinclair, 6990 N Highway 38, Honeyville, on the same highway just south of the springs. Its page lists no opening hours. Phone (435) 730-1885.",
+    "hospital": "Bear River Valley Hospital, 905 North 1000 West, Tremonton, the next town north. Emergency department open 24/7. Main line 435-207-4500, emergency services 435-207-4570.",
+    "backBy": "8:00 PM",
+    "notes": "This quest's water is the staffed, heated pools with lifeguards on duty, and nothing else. Hot water tires you out faster than you expect: take breaks, drink water, and get out if either of you feels dizzy or too warm (that is my common-sense advice, not a rule I found posted). Walk on the pool decks; wet concrete near freezing can be slick. If you ride the slides, the rule is one at a time and feet first, so wait for each other at the bottom. Dry off fully before you go out to the car. Leave at sunset so you are on the interstate before dark; the rest of the drive home is on I-15.",
+    "gasMap": "Sinclair, 6990 N Highway 38, Honeyville, UT",
+    "hospitalMap": "Bear River Valley Hospital, 905 N 1000 W, Tremonton, UT"
+  },
+  "modifiers": [
+    {
+      "id": "budget",
+      "name": "Budget run",
+      "text": "Dinner under $30 for the two of you, at the drive-in side. Entry and gas don't count."
+    },
+    {
+      "id": "passenger-dj",
+      "name": "Passenger's playlist only",
+      "text": "Whoever isn't driving picks every song, both ways. The driver's hands stay on the wheel."
+    },
+    {
+      "id": "titles",
+      "name": "Spa royalty",
+      "text": "For the whole visit you address each other only by invented noble titles. Duchess of the Deep End. Lord Prune-Fingers."
+    },
+    {
+      "id": "narrator",
+      "name": "Nature documentary",
+      "text": "At each new pool, one of you narrates the other getting in, in a hushed wildlife-film voice. Take turns."
+    },
+    {
+      "id": "unplugged",
+      "name": "Unplugged",
+      "text": "Message your trusted person from the parking lot, then both phones stay in the locker until you are out of the water."
+    }
+  ],
+  "challenges": {
+    "coop": [
+      {
+        "id": "c1",
+        "title": "Before and after",
+        "text": "Take a team photo outside the entrance before you go in, and another when you come out, both of you in frame. Compare the faces.",
+        "stat": "charm"
+      },
+      {
+        "id": "c2",
+        "title": "Climb the thermometer",
+        "text": "The springs list Hot Tub 3 at 99 to 101°F, Hot Tub 2 at 102 to 104 and Hot Tub 1 at 103 to 105. Visit all three together, coolest to hottest, with a rest and a drink of water between each.",
+        "stat": "nerve"
+      },
+      {
+        "id": "c3",
+        "title": "Twenty-two thousand years",
+        "text": "The springs say this water is about 22,000 years old. Sitting side by side, each of you names one thing you hope is true about the two of you one year from now.",
+        "stat": "charm"
+      },
+      {
+        "id": "c4",
+        "title": "The ranch house rite",
+        "text": "At Maddox, order one thing made in-house that neither of you has had before, such as the homemade root beer, a hand-dipped shake or the coconut cream pie, and share it.",
+        "stat": "snack"
+      }
+    ],
+    "duels": [
+      {
+        "id": "d1",
+        "title": "Guess the tub",
+        "text": "Staff record the pool temperatures every hour. Before you get in, each of you guesses today's exact temperature for Hot Tub 1. Ask at the front desk together. Closest wins. If the desk can't say, closest to 104 wins.",
+        "stat": "eye"
+      },
+      {
+        "id": "d2",
+        "title": "The long stare",
+        "text": "Side by side in the soaker pool, turn and look at each other with your most serious face. First to laugh loses. Best of three.",
+        "stat": "charm"
+      },
+      {
+        "id": "d3",
+        "title": "Hot springs trivia",
+        "text": "Three questions each, no looking things up. Most right answers wins.",
+        "stat": "nerve",
+        "trivia": [
+          {
+            "q": "What was the business called when it was founded in 1901?",
+            "a": "Madsen Hot Springs."
+          },
+          {
+            "q": "What destroyed the first indoor pool building in 1937?",
+            "a": "A fire started by lightning."
+          },
+          {
+            "q": "Where were the two water slides first installed, before the springs acquired them in the 1980s?",
+            "a": "Willard Bay."
+          },
+          {
+            "q": "From how far underground do the springs say the hot water rises?",
+            "a": "8,000 feet."
+          },
+          {
+            "q": "Honeyville's first mayor, Abraham Hunsaker, had which sweet trade?",
+            "a": "Beekeeper (and farmer)."
+          },
+          {
+            "q": "Why did admission in the early 1900s include a suit rental?",
+            "a": "Guests did not own bathing suits."
+          }
+        ]
+      }
+    ],
+    "secrets": [
+      "Get your partner to say the word \"honey\" without saying it yourself.",
+      "Get your partner to laugh out loud while you're both in the water.",
+      "Hold your partner's hand in three different pools without it seeming planned.",
+      "Get your partner to tell you a swimming story from when they were a kid.",
+      "When you get out, hand your partner their towel before they reach for it.",
+      "Get your partner to invent a name for the 22,000-year-old water.",
+      "Give your partner one sincere compliment in each pool you visit, without them noticing the pattern.",
+      "At the rest stop, quietly treat your partner to one small thing while you're both at the counter or table."
+    ],
+    "boss": {
+      "name": "The Six Waters",
+      "text": "Sit together in every mineral pool that is open today, and tick each one when you're both in it. Take your time and rest between the hot ones. The Olympic pool only opens at 4 PM. The springs are building a new pool, so if any pool on this list is closed, stand beside it together, give it a solemn nod, and tick it anyway.",
+      "loot": "Wristband of the Deep Spring",
+      "parts": [
+        "Hot Tub 3",
+        "Hot Tub 2",
+        "Hot Tub 1",
+        "The soaker pool",
+        "The cave pool",
+        "The Olympic pool (from 4 PM)"
+      ]
+    }
+  },
+  "achievement": {
+    "name": "Crystal Clear",
+    "text": "Soaked in the Deep Spring of Honeyville in the dead of winter."
+  },
+  "unverified": [
+    "Exact drive distance and time. The 36 miles and 40 minutes each way, and the 20 minutes from the springs to Maddox, are my estimates, so let your maps app confirm.",
+    "Whether the springs keep normal Saturday hours on Dec 26. Their hours page lists regular hours for the Christmas school break and says hours may change without notice. Phone (435) 339-0038 before you leave.",
+    "Which pools are open that day. The home page says a new pool is being built and that construction can affect water temperatures.",
+    "The mineral content, the age and depth of the water, and the \"highest ever recorded\" claim are the springs' own figures from their history page. I did not check them against an independent source.",
+    "Towel and swimsuit rentals: the springs' pricing page lists none, though another site mentions them. Bring your own. Payment types are not stated.",
+    "Maddox Ranch House's hours on the Saturday after Christmas, its prices, and how long the wait will be.",
+    "Burgers & Scoops' hours come from a listing site and show no Sunday hours.",
+    "Current UDOT conditions. UDOT's pages only loaded as old copies, so the road report rests on the forecast and on KSL's traffic page.",
+    "Cell coverage in Honeyville was not checked against any carrier map. The Sinclair's opening hours are not listed.",
+    "The map pin uses Visit Utah's coordinates. Another site gives a point about a mile and a half away, so trust the Map link, which searches by street address.",
+    "Whether photos are allowed inside the pool area. The rules page does not say, so the photo challenge is set outside the entrance."
+  ],
+  "safetyCheck": [
+    {
+      "rule": 1,
+      "note": "Every challenge, duel and secret objective is done side by side. The only moments apart are ordinary ones, such as changing rooms or taking turns on a slide, and no challenge asks for them."
+    },
+    {
+      "rule": 2,
+      "note": "The springs are a staffed business 2.7 miles off I-15 in a small town. Treated as daylight-only anyway: the plan leaves at the 5:12 PM sunset and is on the interstate before dusk ends at 5:43."
+    },
+    {
+      "rule": 3,
+      "note": "No night modifier is in this quest's pool and nightOk is false. Dinner after dark is at an open restaurant on a main highway."
+    },
+    {
+      "rule": 4,
+      "note": "An open, paid public business and an open restaurant. Nothing abandoned, private or closed. Its own site was showing current notices this week. The only water on this quest is the heated, lifeguarded pools of that business: no natural or unstaffed water, no breath-holding, no racing."
+    },
+    {
+      "rule": 5,
+      "note": "Interstate and paved state highways on the valley floor. Saturday's forecast is dry with a high near 39°F; snow is not expected until after 2 AM Sunday. No closures found on the route."
+    },
+    {
+      "rule": 6,
+      "note": "Safety card included: cell, gas, hospital and an 8:00 PM back-by time."
+    },
+    {
+      "rule": 7,
+      "note": "The app won't let you set out until you tick the location-share reminder, and asks for a home check-in at the end. The Unplugged modifier has you message your trusted person before the phones go in the locker."
+    },
+    {
+      "rule": 8,
+      "note": "The winter checklist must be ticked before setting out. Towels and dry clothes are extra for this one."
+    },
+    {
+      "rule": 9,
+      "note": "Veto and Bail buttons are always available. Both pay a reward and neither costs anything. No challenge asks you to stay in hot water longer than is comfortable."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Crystal Hot Springs: home page notices",
+      "url": "https://www.crystalhotsprings.net/home/"
+    },
+    {
+      "label": "Crystal Hot Springs: daily and holiday hours",
+      "url": "https://www.crystalhotsprings.net/daily-hours/"
+    },
+    {
+      "label": "Crystal Hot Springs: swimming prices",
+      "url": "https://www.crystalhotsprings.net/swimmingprices/"
+    },
+    {
+      "label": "Crystal Hot Springs: rules and policies",
+      "url": "https://www.crystalhotsprings.net/rules-policies/"
+    },
+    {
+      "label": "Crystal Hot Springs: temperatures",
+      "url": "https://www.crystalhotsprings.net/temperatures/"
+    },
+    {
+      "label": "Crystal Hot Springs: history and information",
+      "url": "https://www.crystalhotsprings.net/history-and-information/"
+    },
+    {
+      "label": "Crystal Hot Springs: driving directions and parking",
+      "url": "https://www.crystalhotsprings.net/driving-directions/"
+    },
+    {
+      "label": "Crystal Hot Springs: contact",
+      "url": "https://www.crystalhotsprings.net/contact/"
+    },
+    {
+      "label": "Visit Utah: Crystal Hot Springs (coordinates)",
+      "url": "https://www.visitutah.com/places-to-go/cities-and-towns/brigham-city/crystal-hot-springs"
+    },
+    {
+      "label": "Hot Springs Guides: Crystal Hot Springs",
+      "url": "https://www.hotspringsguides.com/hot-springs/crystal-hot-springs-utah"
+    },
+    {
+      "label": "National Weather Service point forecast near Honeyville",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=41.6386&lon=-112.0866"
+    },
+    {
+      "label": "KSL traffic and road conditions",
+      "url": "https://www.ksl.com/news/traffic"
+    },
+    {
+      "label": "UDOT Traffic: Northern Utah alerts",
+      "url": "https://www.udottraffic.utah.gov/region/Northern%20Utah"
+    },
+    {
+      "label": "UDOT: I-15 Honeyville to Tremonton project",
+      "url": "https://udotinput.utah.gov/i15honeyvilletotremonton"
+    },
+    {
+      "label": "Sunset times, Brigham City",
+      "url": "https://sunrisesunset.io/us/utah/brigham-city/"
+    },
+    {
+      "label": "Maddox Ranch House",
+      "url": "http://www.maddoxfinefood.com/"
+    },
+    {
+      "label": "Bear River Heritage Area: Maddox Ranch House",
+      "url": "https://bearriverheritage.com/?p=6716"
+    },
+    {
+      "label": "City Weekly listing: Maddox Ranch House hours",
+      "url": "https://local.cityweekly.net/perry-ut/maddox-ranch-house-inc-800-544-5474"
+    },
+    {
+      "label": "Roadtrippers: Burgers & Scoops",
+      "url": "https://maps.roadtrippers.com/us/brigham-city-ut/food-drink/burgers-scoops"
+    },
+    {
+      "label": "Sinclair, Honeyville",
+      "url": "https://stations.sinclairoil.com/ut/honeyville/6990-n-hwy-38"
+    },
+    {
+      "label": "Intermountain Health: Bear River Valley Hospital",
+      "url": "https://www.intermountainhealth.org/locations/bear-river-valley-hospital"
+    },
+    {
+      "label": "AAA gas prices, Utah",
+      "url": "https://gasprices.aaa.com/?state=UT"
+    }
+  ]
+}
